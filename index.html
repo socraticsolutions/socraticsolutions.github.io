@@ -109,28 +109,23 @@
             align-items: flex-start;
         }
 
+        .brand-heading {
+            line-height: 1;
+            margin-bottom: 18px;
+        }
+
         .logo-cropper {
             position: relative;
-            left: -15px; 
-            margin-bottom: 25px;
+            left: -4px; 
             display: block;
         }
         
         .logo-img { 
-            max-width: 98px; 
+            width: 185px;
+            max-width: 100%; 
             height: auto; 
             display: block;
             mix-blend-mode: multiply;
-        }
-        
-        h1 { 
-            font-size: 2.2rem; 
-            font-weight: 600;  
-            letter-spacing: 5px; 
-            text-transform: uppercase;
-            color: #000000;
-            line-height: 1.15;
-            margin-bottom: 12px;
         }
         
         .subtitle { 
@@ -309,6 +304,9 @@
             .right-column {
                 padding: 50px;
             }
+            .logo-img {
+                width: 205px;
+            }
         }
 
         @media (min-width: 1600px) {
@@ -316,8 +314,8 @@
                 max-width: 1300px;
                 gap: 120px;
             }
-            h1 {
-                font-size: 2.8rem;
+            .logo-img {
+                width: 230px;
             }
             .subtitle {
                 font-size: 1.1rem;
@@ -388,10 +386,11 @@
             </nav>
 
             <div class="logo-box">
-                <div class="logo-cropper">
-                    <img src="logo.png" alt="Socratic Solutions Logo" class="logo-img">
-                </div>
-                <h1>Socratic Solutions</h1>
+                <h1 class="brand-heading">
+                    <span class="logo-cropper">
+                        <img src="logo.png" alt="Socratic Solutions" class="logo-img">
+                    </span>
+                </h1>
                 <span class="subtitle">Consulenza Linguistica e Pensiero Critico</span>
             </div>
 
